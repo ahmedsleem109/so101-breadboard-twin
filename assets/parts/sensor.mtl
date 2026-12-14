@@ -1,0 +1,3 @@
+newmtl sensor
+Kd 1 1 1
+map_Kd sensor_top.png

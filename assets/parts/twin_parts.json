@@ -1,0 +1,92 @@
+{
+ "frame": "desk plane (plane.npz c0/R), z up, metres",
+ "parts": {
+  "arduino": {
+   "pos": [
+    -0.08424041795548423,
+    0.022790940853707,
+    -0.0055831121280789375
+   ],
+   "yaw": 0.08245905735795994,
+   "size": [
+    0.0686,
+    0.0534,
+    0.0036
+   ],
+   "mesh": "arduino.obj",
+   "texture": "arduino_top.png",
+   "photo": "pl/p_009.jpg",
+   "cylinders": []
+  },
+  "breadboard": {
+   "pos": [
+    0.09103962050480247,
+    0.03220432945010967,
+    -0.009193883277475834
+   ],
+   "yaw": -1.1874065910026534,
+   "size": [
+    0.1651,
+    0.0546,
+    0.0085
+   ],
+   "mesh": "breadboard.obj",
+   "texture": "breadboard_top.png",
+   "photo": "pl/p_008.jpg",
+   "cylinders": []
+  },
+  "sensor": {
+   "pos": [
+    0.128625,
+    0.03812499999999999,
+    -0.007832941107451915
+   ],
+   "yaw": 1.892546881191539,
+   "size": [
+    0.045,
+    0.02,
+    0.003
+   ],
+   "mesh": "sensor.obj",
+   "texture": "sensor_top.png",
+   "photo": "pl/p_008.jpg",
+   "cylinders": [
+    {
+     "pos": [
+      -0.011858542449772358,
+      0.0,
+      0.009000000000000001
+     ],
+     "radius": 0.008,
+     "half_height": 0.006,
+     "rgba": [
+      0.75,
+      0.75,
+      0.78,
+      1
+     ]
+    },
+    {
+     "pos": [
+      0.011858542449772358,
+      0.0,
+      0.009000000000000001
+     ],
+     "radius": 0.008,
+     "half_height": 0.006,
+     "rgba": [
+      0.75,
+      0.75,
+      0.78,
+      1
+     ]
+    }
+   ]
+  }
+ },
+ "wires": {
+  "file": "wires.npz",
+  "points": 2133,
+  "note": "visual only, traced centrelines"
+ }
+}

@@ -1,0 +1,3 @@
+newmtl arduino
+Kd 1 1 1
+map_Kd arduino_top.png
